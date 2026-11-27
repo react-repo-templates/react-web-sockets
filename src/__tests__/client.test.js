@@ -55,9 +55,7 @@ describe('index.html', () => {
         expect(areaChat).toHaveTextContent(
           'This is test data And another test data'
         ),
-      {
-        options: { timeout: 2000 },
-      }
+      { timeout: 2000 }
     );
   });
 });

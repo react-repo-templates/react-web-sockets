@@ -6,6 +6,7 @@ export default {
   testMatch: [
     '**/?(*.)+(spec|test).js?(x)'
   ],
+  testPathIgnorePatterns: ['/node_modules/', '<rootDir>/server/'],
   moduleNameMapper: {
     '\\.(css|less|scss)$': 'identity-obj-proxy',
   },

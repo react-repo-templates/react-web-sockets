@@ -1,4 +1,6 @@
-//Your implementation
+// Your implementation.
+// Listen on port 8082 and broadcast each incoming message to every connected client.
+// Use CommonJS. The server instance must be named wss.
 
-// Do not remove this export. wss should be the name of you WebSocket Server instance
+// eslint-disable-next-line no-undef
 module.exports = wss;

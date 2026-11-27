@@ -6,6 +6,9 @@ import './App.css';
 // - text on the button
 
 function App({ ws }) {
+  // Send "nickname: message" through ws, and append each incoming message to the chat.
+  void ws;
+
   return (
     <div className="App">
       <h1>Web Sockets</h1>
